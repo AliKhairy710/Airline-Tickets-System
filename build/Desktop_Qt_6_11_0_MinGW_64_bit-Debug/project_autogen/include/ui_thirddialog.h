@@ -39,9 +39,39 @@ public:
         SearchButton = new QPushButton(ThirdDialog);
         SearchButton->setObjectName("SearchButton");
         SearchButton->setGeometry(QRect(450, 350, 451, 191));
+        SearchButton->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         btnBack = new QPushButton(ThirdDialog);
         btnBack->setObjectName("btnBack");
         btnBack->setGeometry(QRect(30, 590, 161, 81));
+        btnBack->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
 
         retranslateUi(ThirdDialog);
 

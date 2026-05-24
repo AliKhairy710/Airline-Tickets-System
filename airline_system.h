@@ -22,15 +22,26 @@ struct Flight {
     QString arrivalTime;
     QString planeCode;
 };
+struct Booking {
+    QString user;
+    QString flight;
+    QString seat;
+};
 
 // ================= GLOBALS =================
 extern Plane planes[50];
 extern Flight flights[100];
 
+
 extern int planeCount;
 extern int flightCount;
+extern Booking bookings[200];
+extern int bookingCount;
 
 // ================= FUNCTIONS =================
+bool isSeatBooked(QString flight, QString seat);
+void loadBookings();
+void saveBookings();
 void loadPlanes();
 void savePlanes();
 

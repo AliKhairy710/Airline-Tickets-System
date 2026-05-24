@@ -1,6 +1,7 @@
 #include "searchdialog.h"
 
-#include "data.h"
+#include "airline_system.h"
+
 #include "ui_searchdialog.h"
 #include "bookingdialog.h"
 #include <QMessageBox>
@@ -25,15 +26,7 @@ void SearchDialog::refreshComboBoxes()
     ui->comboFrom->clear();
     ui->comboTo->clear();
 
-    QStringList cities;
-
-    for(int i = 0; i < flightCount; i++)
-    {
-        cities << flights[i].departureCity;
-        cities << flights[i].arrivalCity;
-    }
-
-    cities.removeDuplicates();
+    QStringList cities = getAllCities();
 
     for(int i = 0; i < cities.size(); i++)
     {
@@ -62,9 +55,9 @@ void SearchDialog::on_btnSearch_clicked()
 
         for(int i = 0; i < flightCount; i++)
         {
-            if(flights[i].departureCity == from &&
-                flights[i].arrivalCity == to &&
-                flights[i].departureDate == date)
+            if(flights[i].departureCity.trimmed().toLower() == from.trimmed().toLower() &&
+                flights[i].arrivalCity.trimmed().toLower() == to.trimmed().toLower() &&
+                flights[i].departureDate.trimmed().toLower() == date.trimmed().toLower())
             {
                 int row = ui->tableFlights->rowCount();
                 ui->tableFlights->insertRow(row);

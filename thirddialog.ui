@@ -41,6 +41,23 @@
      <height>191</height>
     </rect>
    </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #87CEFA;  /* لبني */
+    color: black;               /* النص أسود */
+    border-radius: 8px;
+    padding: 6px;
+    border: 1px solid #5dade2;
+}
+
+QPushButton:hover {
+    background-color: #5dade2;
+}
+
+QPushButton:pressed {
+    background-color: #3498db;
+}</string>
+   </property>
    <property name="text">
     <string>Search Flights</string>
    </property>
@@ -53,6 +70,23 @@
      <width>161</width>
      <height>81</height>
     </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    padding: 6px;
+    border: 1px solid #444;
+}
+
+QPushButton:hover {
+    background-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #555;
+}</string>
    </property>
    <property name="text">
     <string>Back</string>

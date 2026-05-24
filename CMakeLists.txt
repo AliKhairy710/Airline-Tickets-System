@@ -26,10 +26,11 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         secdialog.h secdialog.cpp secdialog.ui
         thirddialog.h thirddialog.cpp thirddialog.ui
         adminmenu.h adminmenu.cpp adminmenu.ui
-        data.h
-        data.cpp
+
+
         searchdialog.h searchdialog.cpp searchdialog.ui
         bookingdialog.h bookingdialog.cpp bookingdialog.ui
+        airline_system.h airline_system.cpp
 
 
 

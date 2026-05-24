@@ -2682,3 +2682,5 @@ C:/Users/Administrator/Documents/project/bookingdialog.h
  mdp:C:/Users/Administrator/Documents/project/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/project_autogen/moc_predefs.h
 C:/Users/Administrator/Documents/project/bookingdialog.cpp
  uic:ui_bookingdialog.h
+C:/Users/Administrator/Documents/project/airline_system.h
+C:/Users/Administrator/Documents/project/airline_system.cpp

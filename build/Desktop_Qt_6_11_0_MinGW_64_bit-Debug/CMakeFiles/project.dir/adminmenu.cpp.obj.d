@@ -385,8 +385,6 @@ CMakeFiles/project.dir/adminmenu.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qsizepolicy.h \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qcursor.h \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qbitmap.h \
- C:\Users\Administrator\Documents\project\data.h \
- C:/Qt/6.11.0/mingw_64/include/QtCore/QString \
  C:/Users/Administrator/Documents/project/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/project_autogen/include/ui_adminmenu.h \
  C:/Qt/6.11.0/mingw_64/include/QtCore/QVariant \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QApplication \
@@ -445,6 +443,9 @@ CMakeFiles/project.dir/adminmenu.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qtablewidget.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qtableview.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QWidget \
+ C:\Users\Administrator\Documents\project\airline_system.h \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/QString \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/QStringList \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QMessageBox \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qmessagebox.h \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qdialogbuttonbox.h

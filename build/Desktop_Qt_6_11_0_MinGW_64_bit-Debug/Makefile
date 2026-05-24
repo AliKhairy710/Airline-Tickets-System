@@ -223,6 +223,30 @@ adminmenu.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/adminmenu.cpp.s
 .PHONY : adminmenu.cpp.s
 
+airline_system.obj: airline_system.cpp.obj
+.PHONY : airline_system.obj
+
+# target to build an object file
+airline_system.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/airline_system.cpp.obj
+.PHONY : airline_system.cpp.obj
+
+airline_system.i: airline_system.cpp.i
+.PHONY : airline_system.i
+
+# target to preprocess a source file
+airline_system.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/airline_system.cpp.i
+.PHONY : airline_system.cpp.i
+
+airline_system.s: airline_system.cpp.s
+.PHONY : airline_system.s
+
+# target to generate assembly for a file
+airline_system.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/airline_system.cpp.s
+.PHONY : airline_system.cpp.s
+
 bookingdialog.obj: bookingdialog.cpp.obj
 .PHONY : bookingdialog.obj
 
@@ -246,30 +270,6 @@ bookingdialog.s: bookingdialog.cpp.s
 bookingdialog.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/bookingdialog.cpp.s
 .PHONY : bookingdialog.cpp.s
-
-data.obj: data.cpp.obj
-.PHONY : data.obj
-
-# target to build an object file
-data.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/data.cpp.obj
-.PHONY : data.cpp.obj
-
-data.i: data.cpp.i
-.PHONY : data.i
-
-# target to preprocess a source file
-data.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/data.cpp.i
-.PHONY : data.cpp.i
-
-data.s: data.cpp.s
-.PHONY : data.s
-
-# target to generate assembly for a file
-data.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\project.dir\build.make CMakeFiles/project.dir/data.cpp.s
-.PHONY : data.cpp.s
 
 main.obj: main.cpp.obj
 .PHONY : main.obj
@@ -433,12 +433,12 @@ help:
 	@echo ... adminmenu.obj
 	@echo ... adminmenu.i
 	@echo ... adminmenu.s
+	@echo ... airline_system.obj
+	@echo ... airline_system.i
+	@echo ... airline_system.s
 	@echo ... bookingdialog.obj
 	@echo ... bookingdialog.i
 	@echo ... bookingdialog.s
-	@echo ... data.obj
-	@echo ... data.i
-	@echo ... data.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s

@@ -1,6 +1,7 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
-#include "data.h"
+#include "airline_system.h"
+
 #include <QMessageBox>
 #include <QPixmap>
 #include <QFile>
@@ -13,6 +14,15 @@ MainWindow::MainWindow(QWidget *parent)
 {
     ui->setupUi(this);
     setWindowState(Qt::WindowMaximized);
+
+
+     QPixmap pix("C:/Users/Administrator/Downloads/project/mainwindow.png");
+     ui->label_pic_2->setPixmap(
+         pix.scaled(ui->label_pic_2->size(),
+                    Qt::KeepAspectRatio,
+                    Qt::SmoothTransformation)
+         );
+    loadBookings();
     loadPlanes();
     loadFlights();
 }

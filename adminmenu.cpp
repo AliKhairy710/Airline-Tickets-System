@@ -1,6 +1,7 @@
 #include "adminmenu.h"
-#include "data.h"
+
 #include "ui_adminmenu.h"
+#include "airline_system.h"
 #include <QMessageBox>
 #include <QString>
 
@@ -9,11 +10,13 @@ Adminmenu::Adminmenu(QWidget *parent)
     , ui(new Ui::Adminmenu)
 {
     ui->setupUi(this);
+
     setWindowState(Qt::WindowMaximized);
-    for(int i = 0; i < planeCount; i++)
-    {
-        ui->comboPlane->addItem(planes[i].code);
-    }
+    QPixmap pix("C:/Users/Administrator/Downloads/project/adminmenu.png");
+    ui->label_pic_3->setPixmap(pix);
+    ui->label_pic_3->setScaledContents(true);
+    refreshPlanesCombo();
+
     ui->comboType->addItem("Flight");
     ui->comboType->addItem("Plane");
 }
@@ -21,6 +24,17 @@ Adminmenu::Adminmenu(QWidget *parent)
 Adminmenu::~Adminmenu()
 {
     delete ui;
+}
+void Adminmenu::refreshPlanesCombo()
+{
+    ui->comboPlane->clear();
+    ui->comboPlane_2->clear();
+
+    for(int i = 0; i < planeCount; i++)
+    {
+        ui->comboPlane->addItem(planes[i].code);
+        ui->comboPlane_2->addItem(planes[i].code);
+    }
 }
 
 void Adminmenu::on_btnBack_clicked()
@@ -60,14 +74,12 @@ void Adminmenu::on_pushButton_searchadmin_clicked()
 
 void Adminmenu::on_pushButton_addplane_2_clicked()
 {
-    if(planeCount >= 50) return;
-
-    planes[planeCount].model = ui->lineModel->text();
-    planes[planeCount].code = ui->lineCode->text();
-    planes[planeCount].rows = ui->lineRows->text().toInt();
-    planes[planeCount].seats = ui->lineSeats->text();
-
-    planeCount++;
+    addPlane(
+        ui->lineModel->text(),
+        ui->lineCode->text(),
+        ui->lineRows->text().toInt(),
+        ui->lineSeats->text()
+        );
 
     savePlanes();
 
@@ -83,23 +95,22 @@ void Adminmenu::on_pushButton_addplane_2_clicked()
 
 
 
-
 void Adminmenu::on_pushButton_searchcode_clicked()
 {
     QString code = ui->lineSearchCode->text().trimmed();
 
-    for(int i = 0; i < planeCount; i++)
-    {
-        if(planes[i].code.trimmed().compare(code, Qt::CaseInsensitive) == 0)
-        {
-            ui->lineModelupdate->setText(planes[i].model);
-            ui->lineRowsupdate->setText(QString::number(planes[i].rows));
-            ui->lineSeatsupdate->setText(planes[i].seats);
-            return;
-        }
-    }
+    int idx = findPlaneByCode(code);
 
-    QMessageBox::warning(this, "Error", "Not Found");
+    if(idx != -1)
+    {
+        ui->lineModelupdate->setText(planes[idx].model);
+        ui->lineRowsupdate->setText(QString::number(planes[idx].rows));
+        ui->lineSeatsupdate->setText(planes[idx].seats);
+    }
+    else
+    {
+        QMessageBox::warning(this, "Error", "Not Found");
+    }
 }
 
 
@@ -109,55 +120,56 @@ void Adminmenu::on_pushButton_updateplane_2_clicked()
 {
     QString code = ui->lineSearchCode->text().trimmed();
 
-    for(int i = 0; i < planeCount; i++)
+    bool ok = updatePlane(
+        code,
+        ui->lineModelupdate->text(),
+        ui->lineRowsupdate->text().toInt(),
+        ui->lineSeatsupdate->text()
+        );
+
+    if(ok)
     {
-        if(planes[i].code == code)
-        {
-            planes[i].model = ui->lineModelupdate->text();
-            planes[i].rows = ui->lineRowsupdate->text().toInt();
-            planes[i].seats = ui->lineSeatsupdate->text();
-
-            savePlanes();
-
-            QMessageBox::information(this, "Done", "Updated");
-            return;
-        }
+        savePlanes();
+        QMessageBox::information(this, "Done", "Updated");
     }
-
-    QMessageBox::warning(this, "Error", "Not Found");
+    else
+    {
+        QMessageBox::warning(this, "Error", "Not Found");
+    }
 }
 
 
 void Adminmenu::on_btnAddFlight_clicked()
 {
-    if(flightCount >= 100) return;
+    bool ok = addFlight(
+        ui->lineFlightNo->text(),
+        ui->lineFrom->text(),
+        ui->lineTo->text(),
+        ui->lineDate->text(),
+        ui->lineTime->text(),
+        ui->lineArrivalDate->text(),
+        ui->lineArrivalTime->text(),
+        ui->comboPlane->currentText()
+        );
 
-    flights[flightCount].flightNumber = ui->lineFlightNo->text();
-    flights[flightCount].departureCity = ui->lineFrom->text();
-    flights[flightCount].arrivalCity = ui->lineTo->text();
+    if(ok)
+    {
+        saveFlights();
 
-    flights[flightCount].departureDate = ui->lineDate->text();
-    flights[flightCount].departureTime = ui->lineTime->text();
+        ui->lineFlightNo->clear();
+        ui->lineFrom->clear();
+        ui->lineTo->clear();
+        ui->lineDate->clear();
+        ui->lineTime->clear();
+        ui->lineArrivalDate->clear();
+        ui->lineArrivalTime->clear();
 
-    flights[flightCount].arrivalDate = ui->lineArrivalDate->text();
-    flights[flightCount].arrivalTime = ui->lineArrivalTime->text();
-
-    flights[flightCount].planeCode = ui->comboPlane->currentText();
-
-    flightCount++;
-
-    saveFlights();
-
-
-    ui->lineFlightNo->clear();
-    ui->lineFrom->clear();
-    ui->lineTo->clear();
-    ui->lineDate->clear();
-    ui->lineTime->clear();
-    ui->lineArrivalDate->clear();
-    ui->lineArrivalTime->clear();
-
-    QMessageBox::information(this, "Done", "Flight Added Successfully");
+        QMessageBox::information(this, "Done", "Flight Added Successfully");
+    }
+    else
+    {
+        QMessageBox::warning(this, "Error", "Flight List Full");
+    }
 }
 
 
@@ -165,54 +177,52 @@ void Adminmenu::on_btnFindFlight_clicked()
 {
     QString no = ui->lineSearchFlightNo->text();
 
-    for(int i = 0; i < flightCount; i++)
+    int idx = findFlightByNumber(no);
+
+    if(idx != -1)
     {
-        if(flights[i].flightNumber == no)
-        {
-            ui->lineFlightNo->setText(flights[i].flightNumber);
-            ui->lineFrom_2->setText(flights[i].departureCity);
-            ui->lineTo_2->setText(flights[i].arrivalCity);
-            ui->lineDate_2->setText(flights[i].departureDate);
-            ui->lineTime_2->setText(flights[i].departureTime);
-            ui->lineArrivalDate_2->setText(flights[i].arrivalDate);
-            ui->lineArrivalTime_2->setText(flights[i].arrivalTime);
+        ui->lineFlightNo->setText(flights[idx].flightNumber);
+        ui->lineFrom_2->setText(flights[idx].departureCity);
+        ui->lineTo_2->setText(flights[idx].arrivalCity);
+        ui->lineDate_2->setText(flights[idx].departureDate);
+        ui->lineTime_2->setText(flights[idx].departureTime);
+        ui->lineArrivalDate_2->setText(flights[idx].arrivalDate);
+        ui->lineArrivalTime_2->setText(flights[idx].arrivalTime);
 
-            ui->comboPlane_2->setCurrentText(flights[i].planeCode);
-
-            return;
-        }
+        ui->comboPlane_2->setCurrentText(flights[idx].planeCode);
     }
-
-    QMessageBox::warning(this, "Error", "Flight Not Found");
+    else
+    {
+        QMessageBox::warning(this, "Error", "Flight Not Found");
+    }
 }
 
 
 void Adminmenu::on_btnUpdateFlight_clicked()
 {
+    QString oldNo = ui->lineSearchFlightNo->text();
 
-    QString no = ui->lineSearchFlightNo->text();
+    bool ok = updateFlight(
+        oldNo,
+        ui->lineFlightNo->text(),
+        ui->lineFrom_2->text(),
+        ui->lineTo_2->text(),
+        ui->lineDate_2->text(),
+        ui->lineTime_2->text(),
+        ui->lineArrivalDate_2->text(),
+        ui->lineArrivalTime_2->text(),
+        ui->comboPlane_2->currentText()
+        );
 
-    for(int i = 0; i < flightCount; i++)
+    if(ok)
     {
-        if(flights[i].flightNumber == no)
-        {
-            flights[i].flightNumber = ui->lineFlightNo->text();
-            flights[i].departureCity = ui->lineFrom->text();
-            flights[i].arrivalCity = ui->lineTo->text();
-            flights[i].departureDate = ui->lineDate->text();
-            flights[i].departureTime = ui->lineTime->text();
-            flights[i].arrivalDate = ui->lineArrivalDate->text();
-            flights[i].arrivalTime = ui->lineArrivalTime->text();
-            flights[i].planeCode = ui->comboPlane->currentText();
-
-            saveFlights();
-
-            QMessageBox::information(this, "Done", "Flight Updated");
-            return;
-        }
+        saveFlights();
+        QMessageBox::information(this, "Done", "Flight Updated");
     }
-
-    QMessageBox::warning(this, "Error", "Flight Not Found");
+    else
+    {
+        QMessageBox::warning(this, "Error", "Flight Not Found");
+    }
 }
 
 
@@ -287,5 +297,40 @@ void Adminmenu::on_btnSearch_clicked()
     {
         QMessageBox::information(this, "No Results", "Nothing found");
     }
+}
+
+
+void Adminmenu::on_pushButton_5_clicked()
+{
+    this->close();
+    parentWidget()->show();
+}
+
+
+void Adminmenu::on_pushButton_4_clicked()
+{
+    this->close();
+    parentWidget()->show();
+}
+
+
+void Adminmenu::on_pushButton_3_clicked()
+{
+    this->close();
+    parentWidget()->show();
+}
+
+
+void Adminmenu::on_pushButton_2_clicked()
+{
+    this->close();
+    parentWidget()->show();
+}
+
+
+void Adminmenu::on_pushButton_clicked()
+{
+    this->close();
+    parentWidget()->show();
 }
 

@@ -385,8 +385,9 @@ CMakeFiles/project.dir/searchdialog.cpp.obj: \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/qsizepolicy.h \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qcursor.h \
  C:/Qt/6.11.0/mingw_64/include/QtGui/qbitmap.h \
- C:\Users\Administrator\Documents\project\data.h \
+ C:\Users\Administrator\Documents\project\airline_system.h \
  C:/Qt/6.11.0/mingw_64/include/QtCore/QString \
+ C:/Qt/6.11.0/mingw_64/include/QtCore/QStringList \
  C:/Users/Administrator/Documents/project/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/project_autogen/include/ui_searchdialog.h \
  C:/Qt/6.11.0/mingw_64/include/QtCore/QVariant \
  C:/Qt/6.11.0/mingw_64/include/QtWidgets/QApplication \

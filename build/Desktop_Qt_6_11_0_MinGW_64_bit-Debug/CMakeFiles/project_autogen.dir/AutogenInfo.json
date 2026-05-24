@@ -341,15 +341,15 @@
 			null
 		],
 		[
-			"C:/Users/Administrator/Documents/project/bookingdialog.h",
+			"C:/Users/Administrator/Documents/project/airline_system.h",
 			"MU",
-			"EWIEGA46WW/moc_bookingdialog.cpp",
+			"EWIEGA46WW/moc_airline_system.cpp",
 			null
 		],
 		[
-			"C:/Users/Administrator/Documents/project/data.h",
+			"C:/Users/Administrator/Documents/project/bookingdialog.h",
 			"MU",
-			"EWIEGA46WW/moc_data.cpp",
+			"EWIEGA46WW/moc_bookingdialog.cpp",
 			null
 		],
 		[
@@ -451,11 +451,15 @@
 	[
 		[ "C:/Users/Administrator/Documents/project/adminmenu.cpp", "MU", null ],
 		[
+			"C:/Users/Administrator/Documents/project/airline_system.cpp",
+			"MU",
+			null
+		],
+		[
 			"C:/Users/Administrator/Documents/project/bookingdialog.cpp",
 			"MU",
 			null
 		],
-		[ "C:/Users/Administrator/Documents/project/data.cpp", "MU", null ],
 		[ "C:/Users/Administrator/Documents/project/main.cpp", "MU", null ],
 		[ "C:/Users/Administrator/Documents/project/mainwindow.cpp", "MU", null ],
 		[

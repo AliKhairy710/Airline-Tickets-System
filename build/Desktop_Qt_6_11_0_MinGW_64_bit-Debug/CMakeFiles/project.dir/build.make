@@ -165,26 +165,11 @@ CMakeFiles/project.dir/adminmenu.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project.dir/adminmenu.cpp.s"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Administrator\Documents\project\adminmenu.cpp -o CMakeFiles\project.dir\adminmenu.cpp.s
 
-CMakeFiles/project.dir/data.cpp.obj: CMakeFiles/project.dir/flags.make
-CMakeFiles/project.dir/data.cpp.obj: CMakeFiles/project.dir/includes_CXX.rsp
-CMakeFiles/project.dir/data.cpp.obj: C:/Users/Administrator/Documents/project/data.cpp
-CMakeFiles/project.dir/data.cpp.obj: CMakeFiles/project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/project.dir/data.cpp.obj"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project.dir/data.cpp.obj -MF CMakeFiles\project.dir\data.cpp.obj.d -o CMakeFiles\project.dir\data.cpp.obj -c C:\Users\Administrator\Documents\project\data.cpp
-
-CMakeFiles/project.dir/data.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/project.dir/data.cpp.i"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Administrator\Documents\project\data.cpp > CMakeFiles\project.dir\data.cpp.i
-
-CMakeFiles/project.dir/data.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project.dir/data.cpp.s"
-	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Administrator\Documents\project\data.cpp -o CMakeFiles\project.dir\data.cpp.s
-
 CMakeFiles/project.dir/searchdialog.cpp.obj: CMakeFiles/project.dir/flags.make
 CMakeFiles/project.dir/searchdialog.cpp.obj: CMakeFiles/project.dir/includes_CXX.rsp
 CMakeFiles/project.dir/searchdialog.cpp.obj: C:/Users/Administrator/Documents/project/searchdialog.cpp
 CMakeFiles/project.dir/searchdialog.cpp.obj: CMakeFiles/project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/project.dir/searchdialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/project.dir/searchdialog.cpp.obj"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project.dir/searchdialog.cpp.obj -MF CMakeFiles\project.dir\searchdialog.cpp.obj.d -o CMakeFiles\project.dir\searchdialog.cpp.obj -c C:\Users\Administrator\Documents\project\searchdialog.cpp
 
 CMakeFiles/project.dir/searchdialog.cpp.i: cmake_force
@@ -199,7 +184,7 @@ CMakeFiles/project.dir/bookingdialog.cpp.obj: CMakeFiles/project.dir/flags.make
 CMakeFiles/project.dir/bookingdialog.cpp.obj: CMakeFiles/project.dir/includes_CXX.rsp
 CMakeFiles/project.dir/bookingdialog.cpp.obj: C:/Users/Administrator/Documents/project/bookingdialog.cpp
 CMakeFiles/project.dir/bookingdialog.cpp.obj: CMakeFiles/project.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/project.dir/bookingdialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/project.dir/bookingdialog.cpp.obj"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project.dir/bookingdialog.cpp.obj -MF CMakeFiles\project.dir\bookingdialog.cpp.obj.d -o CMakeFiles\project.dir\bookingdialog.cpp.obj -c C:\Users\Administrator\Documents\project\bookingdialog.cpp
 
 CMakeFiles/project.dir/bookingdialog.cpp.i: cmake_force
@@ -210,6 +195,21 @@ CMakeFiles/project.dir/bookingdialog.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project.dir/bookingdialog.cpp.s"
 	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Administrator\Documents\project\bookingdialog.cpp -o CMakeFiles\project.dir\bookingdialog.cpp.s
 
+CMakeFiles/project.dir/airline_system.cpp.obj: CMakeFiles/project.dir/flags.make
+CMakeFiles/project.dir/airline_system.cpp.obj: CMakeFiles/project.dir/includes_CXX.rsp
+CMakeFiles/project.dir/airline_system.cpp.obj: C:/Users/Administrator/Documents/project/airline_system.cpp
+CMakeFiles/project.dir/airline_system.cpp.obj: CMakeFiles/project.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\Administrator\Documents\project\build\Desktop_Qt_6_11_0_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/project.dir/airline_system.cpp.obj"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/project.dir/airline_system.cpp.obj -MF CMakeFiles\project.dir\airline_system.cpp.obj.d -o CMakeFiles\project.dir\airline_system.cpp.obj -c C:\Users\Administrator\Documents\project\airline_system.cpp
+
+CMakeFiles/project.dir/airline_system.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/project.dir/airline_system.cpp.i"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\Administrator\Documents\project\airline_system.cpp > CMakeFiles\project.dir\airline_system.cpp.i
+
+CMakeFiles/project.dir/airline_system.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/project.dir/airline_system.cpp.s"
+	C:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\Administrator\Documents\project\airline_system.cpp -o CMakeFiles\project.dir\airline_system.cpp.s
+
 # Object files for target project
 project_OBJECTS = \
 "CMakeFiles/project.dir/project_autogen/mocs_compilation.cpp.obj" \
@@ -218,9 +218,9 @@ project_OBJECTS = \
 "CMakeFiles/project.dir/secdialog.cpp.obj" \
 "CMakeFiles/project.dir/thirddialog.cpp.obj" \
 "CMakeFiles/project.dir/adminmenu.cpp.obj" \
-"CMakeFiles/project.dir/data.cpp.obj" \
 "CMakeFiles/project.dir/searchdialog.cpp.obj" \
-"CMakeFiles/project.dir/bookingdialog.cpp.obj"
+"CMakeFiles/project.dir/bookingdialog.cpp.obj" \
+"CMakeFiles/project.dir/airline_system.cpp.obj"
 
 # External object files for target project
 project_EXTERNAL_OBJECTS =
@@ -231,9 +231,9 @@ project.exe: CMakeFiles/project.dir/mainwindow.cpp.obj
 project.exe: CMakeFiles/project.dir/secdialog.cpp.obj
 project.exe: CMakeFiles/project.dir/thirddialog.cpp.obj
 project.exe: CMakeFiles/project.dir/adminmenu.cpp.obj
-project.exe: CMakeFiles/project.dir/data.cpp.obj
 project.exe: CMakeFiles/project.dir/searchdialog.cpp.obj
 project.exe: CMakeFiles/project.dir/bookingdialog.cpp.obj
+project.exe: CMakeFiles/project.dir/airline_system.cpp.obj
 project.exe: CMakeFiles/project.dir/build.make
 project.exe: C:/Qt/6.11.0/mingw_64/lib/libQt6Widgets.a
 project.exe: C:/Qt/6.11.0/mingw_64/lib/libQt6Gui.a

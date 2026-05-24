@@ -1,7 +1,10 @@
 #ifndef DATA_H
 #define DATA_H
+
 #include <QString>
-// ===== STRUCTS =====
+#include <QStringList>
+
+// لازم تعريف كامل هنا
 struct Flight {
     QString flightNumber;
     QString departureCity;
@@ -20,15 +23,16 @@ struct Plane {
     QString seats;
 };
 
-// ===== GLOBAL ARRAYS =====
+// globals (ONLY extern)
 extern Flight flights[100];
 extern Plane planes[50];
 
 extern int flightCount;
 extern int planeCount;
+
 void loadPlanes();
 void savePlanes();
 void saveFlights();
-void refreshComboBoxes();
-// QString seatLayout;
-#endif // DATA_H
+QStringList getAllCities();
+
+#endif

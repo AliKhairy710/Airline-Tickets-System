@@ -1,10 +1,11 @@
 #include "data.h"
+#include "airline_system.h"
 #include <fstream>
-Flight flights[100];
 Plane planes[50];
+Flight flights[100];
 
-int flightCount = 0;
 int planeCount = 0;
+int flightCount = 0;
 void savePlanes()
 {
     std::ofstream out("planes.txt");

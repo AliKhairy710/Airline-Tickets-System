@@ -34,6 +34,8 @@ public:
     QPushButton *pushButton_searchadmin;
     QPushButton *pushButton_addflight;
     QPushButton *pushButton_updateplane;
+    QPushButton *btnBack;
+    QLabel *label_pic_3;
     QWidget *page_2;
     QLabel *label_2;
     QLineEdit *lineModel;
@@ -41,10 +43,11 @@ public:
     QLineEdit *lineCode;
     QLineEdit *lineSeats;
     QPushButton *pushButton_addplane_2;
-    QLabel *label_7;
     QLabel *label_8;
     QLabel *label_9;
     QLabel *label_10;
+    QLabel *label_25;
+    QPushButton *pushButton;
     QWidget *page_3;
     QLabel *label_3;
     QLineEdit *lineSearchCode;
@@ -57,6 +60,7 @@ public:
     QLabel *label_14;
     QPushButton *pushButton_updateplane_2;
     QPushButton *pushButton_searchcode;
+    QPushButton *pushButton_2;
     QWidget *page_4;
     QLabel *label_4;
     QLineEdit *lineFlightNo;
@@ -76,6 +80,7 @@ public:
     QLabel *lineFlightNo_8;
     QLabel *lineFlightNo_9;
     QPushButton *btnAddFlight;
+    QPushButton *pushButton_3;
     QWidget *page_5;
     QLabel *label_5;
     QLineEdit *lineSearchFlightNo;
@@ -96,6 +101,7 @@ public:
     QComboBox *comboPlane_2;
     QLabel *label_22;
     QPushButton *btnUpdateFlight;
+    QPushButton *pushButton_4;
     QWidget *page_6;
     QLabel *label_6;
     QComboBox *comboType;
@@ -103,7 +109,7 @@ public:
     QLineEdit *lineSearch;
     QPushButton *btnSearch;
     QTableWidget *tableResults;
-    QPushButton *btnBack;
+    QPushButton *pushButton_5;
 
     void setupUi(QDialog *Adminmenu)
     {
@@ -112,12 +118,14 @@ public:
         Adminmenu->resize(1523, 806);
         stackedWidget = new QStackedWidget(Adminmenu);
         stackedWidget->setObjectName("stackedWidget");
-        stackedWidget->setGeometry(QRect(-50, 0, 1411, 551));
+        stackedWidget->setGeometry(QRect(-30, 0, 1751, 941));
         QFont font;
         font.setPointSize(16);
         stackedWidget->setFont(font);
+        stackedWidget->setStyleSheet(QString::fromUtf8(""));
         page = new QWidget();
         page->setObjectName("page");
+        page->setStyleSheet(QString::fromUtf8(""));
         label = new QLabel(page);
         label->setObjectName("label");
         label->setGeometry(QRect(520, 0, 431, 101));
@@ -125,21 +133,118 @@ public:
         font1.setPointSize(20);
         font1.setBold(true);
         label->setFont(font1);
+        label->setStyleSheet(QString::fromUtf8(""));
         pushButton_addplane = new QPushButton(page);
         pushButton_addplane->setObjectName("pushButton_addplane");
         pushButton_addplane->setGeometry(QRect(80, 160, 231, 111));
+        pushButton_addplane->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         pushButton_updateflight = new QPushButton(page);
         pushButton_updateflight->setObjectName("pushButton_updateflight");
-        pushButton_updateflight->setGeometry(QRect(1150, 270, 231, 111));
+        pushButton_updateflight->setGeometry(QRect(1140, 310, 231, 111));
+        pushButton_updateflight->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         pushButton_searchadmin = new QPushButton(page);
         pushButton_searchadmin->setObjectName("pushButton_searchadmin");
         pushButton_searchadmin->setGeometry(QRect(590, 220, 231, 111));
+        pushButton_searchadmin->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         pushButton_addflight = new QPushButton(page);
         pushButton_addflight->setObjectName("pushButton_addflight");
-        pushButton_addflight->setGeometry(QRect(1150, 160, 231, 111));
+        pushButton_addflight->setGeometry(QRect(1140, 200, 231, 111));
+        pushButton_addflight->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         pushButton_updateplane = new QPushButton(page);
         pushButton_updateplane->setObjectName("pushButton_updateplane");
         pushButton_updateplane->setGeometry(QRect(80, 270, 231, 111));
+        pushButton_updateplane->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
+        btnBack = new QPushButton(page);
+        btnBack->setObjectName("btnBack");
+        btnBack->setGeometry(QRect(50, 590, 201, 81));
+        btnBack->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
+        label_pic_3 = new QLabel(page);
+        label_pic_3->setObjectName("label_pic_3");
+        label_pic_3->setGeometry(QRect(330, 340, 791, 431));
         stackedWidget->addWidget(page);
         page_2 = new QWidget();
         page_2->setObjectName("page_2");
@@ -166,15 +271,26 @@ public:
         pushButton_addplane_2 = new QPushButton(page_2);
         pushButton_addplane_2->setObjectName("pushButton_addplane_2");
         pushButton_addplane_2->setGeometry(QRect(580, 410, 181, 81));
-        label_7 = new QLabel(page_2);
-        label_7->setObjectName("label_7");
-        label_7->setGeometry(QRect(460, 110, 131, 81));
-        QFont font3;
-        font3.setPointSize(20);
-        label_7->setFont(font3);
+        pushButton_addplane_2->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         label_8 = new QLabel(page_2);
         label_8->setObjectName("label_8");
         label_8->setGeometry(QRect(480, 180, 131, 81));
+        QFont font3;
+        font3.setPointSize(20);
         label_8->setFont(font3);
         label_9 = new QLabel(page_2);
         label_9->setObjectName("label_9");
@@ -184,6 +300,28 @@ public:
         label_10->setObjectName("label_10");
         label_10->setGeometry(QRect(470, 300, 131, 81));
         label_10->setFont(font3);
+        label_25 = new QLabel(page_2);
+        label_25->setObjectName("label_25");
+        label_25->setGeometry(QRect(460, 110, 101, 81));
+        label_25->setFont(font3);
+        pushButton = new QPushButton(page_2);
+        pushButton->setObjectName("pushButton");
+        pushButton->setGeometry(QRect(40, 600, 241, 91));
+        pushButton->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
         stackedWidget->addWidget(page_2);
         page_3 = new QWidget();
         page_3->setObjectName("page_3");
@@ -225,9 +363,57 @@ public:
         pushButton_updateplane_2 = new QPushButton(page_3);
         pushButton_updateplane_2->setObjectName("pushButton_updateplane_2");
         pushButton_updateplane_2->setGeometry(QRect(580, 430, 201, 81));
+        pushButton_updateplane_2->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         pushButton_searchcode = new QPushButton(page_3);
         pushButton_searchcode->setObjectName("pushButton_searchcode");
         pushButton_searchcode->setGeometry(QRect(810, 110, 141, 61));
+        pushButton_searchcode->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
+        pushButton_2 = new QPushButton(page_3);
+        pushButton_2->setObjectName("pushButton_2");
+        pushButton_2->setGeometry(QRect(30, 600, 181, 91));
+        pushButton_2->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
         stackedWidget->addWidget(page_3);
         page_4 = new QWidget();
         page_4->setObjectName("page_4");
@@ -286,6 +472,24 @@ public:
         btnAddFlight = new QPushButton(page_4);
         btnAddFlight->setObjectName("btnAddFlight");
         btnAddFlight->setGeometry(QRect(810, 420, 201, 111));
+        btnAddFlight->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
+        pushButton_3 = new QPushButton(page_4);
+        pushButton_3->setObjectName("pushButton_3");
+        pushButton_3->setGeometry(QRect(40, 600, 181, 91));
         stackedWidget->addWidget(page_4);
         page_5 = new QWidget();
         page_5->setObjectName("page_5");
@@ -298,13 +502,28 @@ public:
         lineSearchFlightNo->setGeometry(QRect(650, 100, 210, 44));
         label_15 = new QLabel(page_5);
         label_15->setObjectName("label_15");
-        label_15->setGeometry(QRect(530, 70, 191, 91));
+        label_15->setGeometry(QRect(520, 80, 121, 71));
         btnFindFlight = new QPushButton(page_5);
         btnFindFlight->setObjectName("btnFindFlight");
         btnFindFlight->setGeometry(QRect(880, 100, 201, 51));
+        btnFindFlight->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         label_16 = new QLabel(page_5);
         label_16->setObjectName("label_16");
-        label_16->setGeometry(QRect(570, 150, 191, 91));
+        label_16->setGeometry(QRect(570, 180, 71, 41));
         lineFrom_2 = new QLineEdit(page_5);
         lineFrom_2->setObjectName("lineFrom_2");
         lineFrom_2->setGeometry(QRect(640, 180, 210, 44));
@@ -325,28 +544,61 @@ public:
         lineArrivalTime_2->setGeometry(QRect(640, 380, 210, 44));
         label_17 = new QLabel(page_5);
         label_17->setObjectName("label_17");
-        label_17->setGeometry(QRect(600, 190, 191, 91));
+        label_17->setGeometry(QRect(590, 220, 51, 41));
         label_18 = new QLabel(page_5);
         label_18->setObjectName("label_18");
-        label_18->setGeometry(QRect(580, 230, 191, 91));
+        label_18->setGeometry(QRect(570, 260, 71, 41));
         label_19 = new QLabel(page_5);
         label_19->setObjectName("label_19");
-        label_19->setGeometry(QRect(570, 270, 191, 91));
+        label_19->setGeometry(QRect(570, 300, 71, 51));
         label_20 = new QLabel(page_5);
         label_20->setObjectName("label_20");
-        label_20->setGeometry(QRect(500, 350, 191, 91));
+        label_20->setGeometry(QRect(500, 380, 141, 41));
         label_21 = new QLabel(page_5);
         label_21->setObjectName("label_21");
-        label_21->setGeometry(QRect(500, 310, 191, 91));
+        label_21->setGeometry(QRect(500, 350, 141, 31));
         comboPlane_2 = new QComboBox(page_5);
         comboPlane_2->setObjectName("comboPlane_2");
-        comboPlane_2->setGeometry(QRect(600, 430, 117, 44));
+        comboPlane_2->setGeometry(QRect(600, 450, 117, 44));
         label_22 = new QLabel(page_5);
         label_22->setObjectName("label_22");
-        label_22->setGeometry(QRect(530, 420, 71, 36));
+        label_22->setGeometry(QRect(530, 450, 71, 36));
         btnUpdateFlight = new QPushButton(page_5);
         btnUpdateFlight->setObjectName("btnUpdateFlight");
         btnUpdateFlight->setGeometry(QRect(850, 430, 201, 81));
+        btnUpdateFlight->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
+        pushButton_4 = new QPushButton(page_5);
+        pushButton_4->setObjectName("pushButton_4");
+        pushButton_4->setGeometry(QRect(40, 590, 171, 101));
+        pushButton_4->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
         stackedWidget->addWidget(page_5);
         page_6 = new QWidget();
         page_6->setObjectName("page_6");
@@ -366,13 +618,43 @@ public:
         btnSearch = new QPushButton(page_6);
         btnSearch->setObjectName("btnSearch");
         btnSearch->setGeometry(QRect(760, 60, 152, 45));
+        btnSearch->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: #87CEFA;  /* \331\204\330\250\331\206\331\212 */\n"
+"    color: black;               /* \330\247\331\204\331\206\330\265 \330\243\330\263\331\210\330\257 */\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #5dade2;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #3498db;\n"
+"}"));
         tableResults = new QTableWidget(page_6);
         tableResults->setObjectName("tableResults");
         tableResults->setGeometry(QRect(60, 150, 1341, 391));
+        pushButton_5 = new QPushButton(page_6);
+        pushButton_5->setObjectName("pushButton_5");
+        pushButton_5->setGeometry(QRect(30, 600, 221, 101));
+        pushButton_5->setStyleSheet(QString::fromUtf8("QPushButton {\n"
+"    background-color: black;\n"
+"    color: white;\n"
+"    border-radius: 8px;\n"
+"    padding: 6px;\n"
+"    border: 1px solid #444;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #222;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #555;\n"
+"}"));
         stackedWidget->addWidget(page_6);
-        btnBack = new QPushButton(Adminmenu);
-        btnBack->setObjectName("btnBack");
-        btnBack->setGeometry(QRect(20, 580, 201, 81));
 
         retranslateUi(Adminmenu);
 
@@ -391,12 +673,15 @@ public:
         pushButton_searchadmin->setText(QCoreApplication::translate("Adminmenu", "Search", nullptr));
         pushButton_addflight->setText(QCoreApplication::translate("Adminmenu", "Add Flight", nullptr));
         pushButton_updateplane->setText(QCoreApplication::translate("Adminmenu", "Update Plane", nullptr));
+        btnBack->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
+        label_pic_3->setText(QCoreApplication::translate("Adminmenu", "TextLabel", nullptr));
         label_2->setText(QCoreApplication::translate("Adminmenu", "Add Plane", nullptr));
         pushButton_addplane_2->setText(QCoreApplication::translate("Adminmenu", "Add", nullptr));
-        label_7->setText(QCoreApplication::translate("Adminmenu", "Model:", nullptr));
         label_8->setText(QCoreApplication::translate("Adminmenu", "Code:", nullptr));
         label_9->setText(QCoreApplication::translate("Adminmenu", "Rows:", nullptr));
         label_10->setText(QCoreApplication::translate("Adminmenu", "Seats:", nullptr));
+        label_25->setText(QCoreApplication::translate("Adminmenu", "Model:", nullptr));
+        pushButton->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
         label_3->setText(QCoreApplication::translate("Adminmenu", "Update Plane", nullptr));
         label_11->setText(QCoreApplication::translate("Adminmenu", "Search Code:", nullptr));
         label_12->setText(QCoreApplication::translate("Adminmenu", "Rows:", nullptr));
@@ -404,6 +689,7 @@ public:
         label_14->setText(QCoreApplication::translate("Adminmenu", "Model:", nullptr));
         pushButton_updateplane_2->setText(QCoreApplication::translate("Adminmenu", "Update", nullptr));
         pushButton_searchcode->setText(QCoreApplication::translate("Adminmenu", "Search", nullptr));
+        pushButton_2->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
         label_4->setText(QCoreApplication::translate("Adminmenu", "Add Flight", nullptr));
         label_24->setText(QCoreApplication::translate("Adminmenu", "Flight Number:", nullptr));
         lineFlightNo_2->setText(QCoreApplication::translate("Adminmenu", "Departure City:", nullptr));
@@ -414,6 +700,7 @@ public:
         lineFlightNo_8->setText(QCoreApplication::translate("Adminmenu", "Arrival Time:", nullptr));
         lineFlightNo_9->setText(QCoreApplication::translate("Adminmenu", "Plane:", nullptr));
         btnAddFlight->setText(QCoreApplication::translate("Adminmenu", "Add", nullptr));
+        pushButton_3->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
         label_5->setText(QCoreApplication::translate("Adminmenu", "Update Flight", nullptr));
         label_15->setText(QCoreApplication::translate("Adminmenu", "Flight No:", nullptr));
         btnFindFlight->setText(QCoreApplication::translate("Adminmenu", "Search Flight", nullptr));
@@ -425,10 +712,11 @@ public:
         label_21->setText(QCoreApplication::translate("Adminmenu", "ArrivalDate:", nullptr));
         label_22->setText(QCoreApplication::translate("Adminmenu", "Plane:", nullptr));
         btnUpdateFlight->setText(QCoreApplication::translate("Adminmenu", "Update", nullptr));
+        pushButton_4->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
         label_6->setText(QCoreApplication::translate("Adminmenu", "Admin Search", nullptr));
         label_23->setText(QCoreApplication::translate("Adminmenu", "Type:", nullptr));
         btnSearch->setText(QCoreApplication::translate("Adminmenu", "Search", nullptr));
-        btnBack->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
+        pushButton_5->setText(QCoreApplication::translate("Adminmenu", "Back", nullptr));
     } // retranslateUi
 
 };

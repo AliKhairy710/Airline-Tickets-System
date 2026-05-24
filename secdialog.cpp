@@ -3,6 +3,8 @@
 #include "ui_secdialog.h"
 #include <QMessageBox>
 #include <QPixmap>
+#include <QPalette>
+#include <QBrush>
 SecDialog::SecDialog(QWidget *parent)
     : QDialog(parent)
     , ui(new Ui::SecDialog)
@@ -25,7 +27,7 @@ void SecDialog::on_btnBack_clicked()
 
 void SecDialog::on_pushButton_login_clicked()
 {
-    QString username = ui->lineEdit_user->text();
+    QString username = ui->lineEdit_user->text().trimmed();;
     QString password = ui->lineEdit_password->text();
     if(username == "admin" && password == "1234"){
         hide();

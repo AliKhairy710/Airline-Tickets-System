@@ -4,9 +4,10 @@
 #include <fstream>
 Plane planes[50];
 Flight flights[100];
-
 int planeCount = 0;
 int flightCount = 0;
+Booking bookings[200];
+int bookingCount = 0;
 void savePlanes()
 {
     std::ofstream out("planes.txt");
@@ -222,4 +223,49 @@ QStringList getAllCities()
     cities.removeDuplicates();
 
     return cities;
+}
+void saveBookings()
+{
+    std::ofstream out("booking.txt");
+
+    for(int i = 0; i < bookingCount; i++)
+    {
+        out << bookings[i].user.toStdString() << " "
+            << bookings[i].flight.toStdString() << " "
+            << bookings[i].seat.toStdString() << "\n";
+    }
+
+    out.close();
+}
+void loadBookings()
+{
+    std::ifstream in("booking.txt");
+
+    if(!in.is_open()) return;
+
+    bookingCount = 0;
+
+    std::string user, flight, seat;
+
+    while(in >> user >> flight >> seat)
+    {
+        bookings[bookingCount].user = QString::fromStdString(user);
+        bookings[bookingCount].flight = QString::fromStdString(flight);
+        bookings[bookingCount].seat = QString::fromStdString(seat);
+
+        bookingCount++;
+    }
+
+    in.close();
+}
+bool isSeatBooked(QString flight, QString seat)
+{
+    for(int i = 0; i < bookingCount; i++)
+    {
+        if(bookings[i].flight == flight && bookings[i].seat == seat)
+        {
+            return true;
+        }
+    }
+    return false;
 }

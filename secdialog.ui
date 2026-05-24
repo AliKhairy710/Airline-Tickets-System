@@ -102,6 +102,23 @@
       <height>41</height>
      </rect>
     </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: #87CEFA;  /* لبني */
+    color: black;               /* النص أسود */
+    border-radius: 8px;
+    padding: 6px;
+    border: 1px solid #5dade2;
+}
+
+QPushButton:hover {
+    background-color: #5dade2;
+}
+
+QPushButton:pressed {
+    background-color: #3498db;
+}</string>
+    </property>
     <property name="text">
      <string>Login</string>
     </property>
@@ -110,8 +127,8 @@
   <widget class="QLabel" name="label_pic">
    <property name="geometry">
     <rect>
-     <x>80</x>
-     <y>120</y>
+     <x>160</x>
+     <y>100</y>
      <width>431</width>
      <height>511</height>
     </rect>
@@ -128,6 +145,23 @@
      <width>161</width>
      <height>71</height>
     </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    padding: 6px;
+    border: 1px solid #444;
+}
+
+QPushButton:hover {
+    background-color: #222;
+}
+
+QPushButton:pressed {
+    background-color: #555;
+}</string>
    </property>
    <property name="text">
     <string>Back</string>
